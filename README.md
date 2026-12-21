@@ -1,5 +1,7 @@
 # Commercial property research and CSV analysis
 
+[Project documentation — Underwriting Decision Support, Portfolio Intelligence and AI Performance & Evaluation](PROJECT_DOCUMENTATION.md)
+
 ## New business
 
 Open **Underwriting Decision Support → New Proposal**. Select Flood or Wildfire, choose
