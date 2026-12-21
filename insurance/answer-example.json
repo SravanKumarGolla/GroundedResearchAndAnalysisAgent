@@ -1,0 +1,246 @@
+{
+  "account": "HW-27",
+  "question": "What is the illustrative flood deductible for Harbor Works?",
+  "namespace": "synthetic-v2-f269c574574203d4",
+  "model": "qwen3:8b",
+  "provider": "ollama",
+  "timestamp": "2026-12-20T22:25:57+00:00",
+  "rows": [
+    {
+      "method": "Dense",
+      "question": "What is the illustrative flood deductible for Harbor Works?",
+      "answer": "The illustrative flood deductible for Harbor Works is $120,000 per occurrence [1].",
+      "evidence": [
+        {
+          "source": "HW-27-POL · Harbor Works · Draft terms · 2026-12-10 · §2",
+          "text": "## Flood deductible\nThe illustrative flood deductible is $120,000 per occurrence. Apply 3% to the combined property value of $4,000,000, subject to a $75,000 minimum. Business income is outside the deductible base."
+        },
+        {
+          "source": "HW-27-POL · Harbor Works · Draft terms · 2026-12-10 · §3",
+          "text": "## Flood limit and income delay\nThe flood sublimit is $500,000 annual location aggregate. The business income waiting period is 72 hours from covered damage. Expense caps within the sublimit do not increase it."
+        },
+        {
+          "source": "HW-27-UW · Harbor Works · Underwriting · 2026-12-14 · §3",
+          "text": "## Rationale and next action\nThe 2024 payment falls outside the proposed annual aggregate. The requested $1 million flood limit exceeds the draft by $500,000. Route the exception and the missing engineering evidence to the catastrophe desk."
+        },
+        {
+          "source": "HW-27-UW · Harbor Works · Underwriting · 2026-12-14 · §2",
+          "text": "## Retention calculation\nUse the values from HW-27-SUB. 3% of $4,000,000 is $120,000. Compare with the $75,000 floor and retain the larger amount, $120,000. This is the ordinary flood retention in HW-27-POL."
+        },
+        {
+          "source": "HW-27-POL · Harbor Works · Draft terms · 2026-12-10 · §4",
+          "text": "## Special conditions\nThe standard wildfire extension carries a separate $80,000 deductible, a $2,000,000 occurrence limit and a 48-hour income waiting period. Smoke cleanup requires a contamination report."
+        },
+        {
+          "source": "HW-27-UW · Harbor Works · Underwriting · 2026-12-14 · §1",
+          "text": "## Decision record\nSpecialist referral. The elevated flood tier is an assigned training input. This recommendation does not bind coverage. Refer any increase above the draft limit to a senior reviewer."
+        }
+      ],
+      "checks": [
+        {
+          "line": "The illustrative flood deductible for Harbor Works is $120,000 per occurrence [1].",
+          "refs": [
+            1
+          ],
+          "verdict": "Supported",
+          "reason": "The excerpt explicitly states that the illustrative flood deductible for Harbor Works is $120,000 per occurrence, which directly supports the claim."
+        }
+      ],
+      "queries": [
+        "What is the illustrative flood deductible for Harbor Works?",
+        "illustrative flood deductible for Harbor Works"
+      ],
+      "issues": [],
+      "retrieval": 0.6632247000234202,
+      "generation": 3.5711590999853797,
+      "evaluation": 6.706490300013684,
+      "response": 4.291352000029292,
+      "faithfulness": 1.0,
+      "relevance": 1.0,
+      "support": 1.0,
+      "claims": [
+        {
+          "statement": "The illustrative flood deductible for Harbor Works is set at 120000 dollars per occurrence.",
+          "reason": "The context explicitly states that the illustrative flood deductible is $120,000 per occurrence.",
+          "verdict": 1
+        }
+      ]
+    },
+    {
+      "method": "BM25",
+      "question": "What is the illustrative flood deductible for Harbor Works?",
+      "answer": "The illustrative flood deductible for Harbor Works is $120,000 per occurrence [1].",
+      "evidence": [
+        {
+          "source": "HW-27-POL · Harbor Works · Draft terms · 2026-12-10 · §2",
+          "text": "## Flood deductible\nThe illustrative flood deductible is $120,000 per occurrence. Apply 3% to the combined property value of $4,000,000, subject to a $75,000 minimum. Business income is outside the deductible base."
+        },
+        {
+          "source": "HW-27-POL · Harbor Works · Draft terms · 2026-12-10 · §3",
+          "text": "## Flood limit and income delay\nThe flood sublimit is $500,000 annual location aggregate. The business income waiting period is 72 hours from covered damage. Expense caps within the sublimit do not increase it."
+        },
+        {
+          "source": "HW-27-ENG · Harbor Works · Inspection · 2026-12-08 · §1",
+          "text": "## Site visit\nLocation 01 was inspected on December 5, 2026 for flood exposure. This report includes follow-up through December 8. The visit documents visible conditions and supplied records only."
+        },
+        {
+          "source": "HW-27-UW · Harbor Works · Underwriting · 2026-12-14 · §2",
+          "text": "## Retention calculation\nUse the values from HW-27-SUB. 3% of $4,000,000 is $120,000. Compare with the $75,000 floor and retain the larger amount, $120,000. This is the ordinary flood retention in HW-27-POL."
+        },
+        {
+          "source": "HW-27-UW · Harbor Works · Underwriting · 2026-12-14 · §1",
+          "text": "## Decision record\nSpecialist referral. The elevated flood tier is an assigned training input. This recommendation does not bind coverage. Refer any increase above the draft limit to a senior reviewer."
+        },
+        {
+          "source": "HW-27-POL · Harbor Works · Draft terms · 2026-12-10 · §4",
+          "text": "## Special conditions\nThe standard wildfire extension carries a separate $80,000 deductible, a $2,000,000 occurrence limit and a 48-hour income waiting period. Smoke cleanup requires a contamination report."
+        }
+      ],
+      "checks": [
+        {
+          "line": "The illustrative flood deductible for Harbor Works is $120,000 per occurrence [1].",
+          "refs": [
+            1
+          ],
+          "verdict": "Supported",
+          "reason": "The excerpt explicitly states that the illustrative flood deductible for Harbor Works is $120,000 per occurrence, matching the claim exactly."
+        }
+      ],
+      "queries": [
+        "What is the illustrative flood deductible for Harbor Works?",
+        "illustrative flood deductible"
+      ],
+      "issues": [],
+      "retrieval": 0.18975429999409243,
+      "generation": 3.3311456000083126,
+      "evaluation": 4.475186199997552,
+      "response": 3.5298698999686167,
+      "faithfulness": 1.0,
+      "relevance": 1.0,
+      "support": 1.0,
+      "claims": [
+        {
+          "statement": "The illustrative flood deductible for Harbor Works is set at 120000 dollars per occurrence.",
+          "reason": "The context explicitly states that the illustrative flood deductible is $120,000 per occurrence.",
+          "verdict": 1
+        }
+      ]
+    },
+    {
+      "method": "Hybrid",
+      "question": "What is the illustrative flood deductible for Harbor Works?",
+      "answer": "The illustrative flood deductible for Harbor Works is $120,000 per occurrence [1].",
+      "evidence": [
+        {
+          "source": "HW-27-POL · Harbor Works · Draft terms · 2026-12-10 · §2",
+          "text": "## Flood deductible\nThe illustrative flood deductible is $120,000 per occurrence. Apply 3% to the combined property value of $4,000,000, subject to a $75,000 minimum. Business income is outside the deductible base."
+        },
+        {
+          "source": "HW-27-POL · Harbor Works · Draft terms · 2026-12-10 · §3",
+          "text": "## Flood limit and income delay\nThe flood sublimit is $500,000 annual location aggregate. The business income waiting period is 72 hours from covered damage. Expense caps within the sublimit do not increase it."
+        },
+        {
+          "source": "HW-27-UW · Harbor Works · Underwriting · 2026-12-14 · §2",
+          "text": "## Retention calculation\nUse the values from HW-27-SUB. 3% of $4,000,000 is $120,000. Compare with the $75,000 floor and retain the larger amount, $120,000. This is the ordinary flood retention in HW-27-POL."
+        },
+        {
+          "source": "HW-27-POL · Harbor Works · Draft terms · 2026-12-10 · §4",
+          "text": "## Special conditions\nThe standard wildfire extension carries a separate $80,000 deductible, a $2,000,000 occurrence limit and a 48-hour income waiting period. Smoke cleanup requires a contamination report."
+        },
+        {
+          "source": "HW-27-UW · Harbor Works · Underwriting · 2026-12-14 · §1",
+          "text": "## Decision record\nSpecialist referral. The elevated flood tier is an assigned training input. This recommendation does not bind coverage. Refer any increase above the draft limit to a senior reviewer."
+        },
+        {
+          "source": "HW-27-UW · Harbor Works · Underwriting · 2026-12-14 · §3",
+          "text": "## Rationale and next action\nThe 2024 payment falls outside the proposed annual aggregate. The requested $1 million flood limit exceeds the draft by $500,000. Route the exception and the missing engineering evidence to the catastrophe desk."
+        }
+      ],
+      "checks": [
+        {
+          "line": "The illustrative flood deductible for Harbor Works is $120,000 per occurrence [1].",
+          "refs": [
+            1
+          ],
+          "verdict": "Supported",
+          "reason": "The excerpt explicitly states that the illustrative flood deductible for Harbor Works is $120,000 per occurrence, matching the claim exactly."
+        }
+      ],
+      "queries": [
+        "What is the illustrative flood deductible for Harbor Works?",
+        "illustrative flood deductible for Harbor Works"
+      ],
+      "issues": [],
+      "retrieval": 0.6624064000789076,
+      "generation": 1.4404027999844402,
+      "evaluation": 4.368663100001868,
+      "response": 2.112302900000941,
+      "faithfulness": 1.0,
+      "relevance": 1.0,
+      "support": 1.0,
+      "claims": [
+        {
+          "statement": "The illustrative flood deductible for Harbor Works is set at 120000 dollars per occurrence.",
+          "reason": "The context explicitly states that the illustrative flood deductible is $120,000 per occurrence.",
+          "verdict": 1
+        }
+      ]
+    },
+    {
+      "method": "Hybrid + rerank",
+      "question": "What is the illustrative flood deductible for Harbor Works?",
+      "answer": "The illustrative flood deductible for Harbor Works is $120,000 per occurrence [1].",
+      "evidence": [
+        {
+          "source": "HW-27-POL · Harbor Works · Draft terms · 2026-12-10 · §2",
+          "text": "## Flood deductible\nThe illustrative flood deductible is $120,000 per occurrence. Apply 3% to the combined property value of $4,000,000, subject to a $75,000 minimum. Business income is outside the deductible base."
+        },
+        {
+          "source": "HW-27-UW · Harbor Works · Underwriting · 2026-12-14 · §3",
+          "text": "## Rationale and next action\nThe 2024 payment falls outside the proposed annual aggregate. The requested $1 million flood limit exceeds the draft by $500,000. Route the exception and the missing engineering evidence to the catastrophe desk."
+        },
+        {
+          "source": "HW-27-POL · Harbor Works · Draft terms · 2026-12-10 · §3",
+          "text": "## Flood limit and income delay\nThe flood sublimit is $500,000 annual location aggregate. The business income waiting period is 72 hours from covered damage. Expense caps within the sublimit do not increase it."
+        },
+        {
+          "source": "HW-27-UW · Harbor Works · Underwriting · 2026-12-14 · §2",
+          "text": "## Retention calculation\nUse the values from HW-27-SUB. 3% of $4,000,000 is $120,000. Compare with the $75,000 floor and retain the larger amount, $120,000. This is the ordinary flood retention in HW-27-POL."
+        },
+        {
+          "source": "HW-27-CLM · Harbor Works · Claims · 2026-12-04 · §4",
+          "text": "## Adjuster note\nThe carrier closed the flood file after paying the final stock invoice. A separate 2023 theft payment of $12,000 sits outside this event. No wildfire claims appear in the five-year return."
+        }
+      ],
+      "checks": [
+        {
+          "line": "The illustrative flood deductible for Harbor Works is $120,000 per occurrence [1].",
+          "refs": [
+            1
+          ],
+          "verdict": "Supported",
+          "reason": "The excerpt explicitly states that the illustrative flood deductible for Harbor Works is $120,000 per occurrence, matching the claim exactly."
+        }
+      ],
+      "queries": [
+        "What is the illustrative flood deductible for Harbor Works?",
+        "illustrative flood deductible for Harbor Works"
+      ],
+      "issues": [],
+      "retrieval": 0.8096203000168316,
+      "generation": 1.3819499000092037,
+      "evaluation": 4.431334300024901,
+      "response": 2.1995185999548994,
+      "faithfulness": 1.0,
+      "relevance": 1.0,
+      "support": 1.0,
+      "claims": [
+        {
+          "statement": "The illustrative flood deductible for Harbor Works is set at 120000 dollars per occurrence.",
+          "reason": "The context explicitly states that the illustrative flood deductible is $120,000 per occurrence.",
+          "verdict": 1
+        }
+      ]
+    }
+  ]
+}

@@ -4,4 +4,9 @@ langgraph>=1.0,<2.0
 pandas>=2.2
 plotly>=5.24
 python-dotenv>=1.0
-streamlit>=1.40
+streamlit>=1.45
+pypdf>=6,<8
+pinecone>=7.3,<8
+requests>=2.32,<3
+reportlab>=4,<5
+ragas==0.4.4

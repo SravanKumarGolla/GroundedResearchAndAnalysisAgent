@@ -1,0 +1,21 @@
+order_id,order_date,region,category,product,units_sold,amount,age,status,rating
+ORD-1001,1/3/2025,East,Electronics,Headphones,2,120,34,complete,4.5
+ORD-1002,1/5/2025,West,Home,Mugs,3,45,42,complete,4
+ORD-1003,1/8/2025,North,Clothing,T-shirt,2,50,28,complete,
+ORD-1004,1/11/2025,South,Electronics,Keyboard,1,80,51,pending,3.8
+ORD-1005,1/14/2025,East,Home,Lamp,1,75,37,complete,4.2
+ORD-1006,1/17/2025,West,Clothing,Jacket,1,120,29,returned,2.5
+ORD-1007,1/20/2025,North,Electronics,Mouse,2,50,45,complete,4.1
+ORD-1008,1/23/2025,South,Home,Kettle,1,65,,complete,4.3
+ORD-1009,1/26/2025,East,Clothing,Shoes,1,90,23,complete,4.6
+ORD-1010,1/29/2025,West,Electronics,Monitor,1,220,39,complete,4.7
+ORD-1011,2/1/2025,North,Home,Chair,1,150,61,pending,3.5
+ORD-1012,2/4/2025,South,Clothing,Jeans,2,110,33,complete,4.4
+ORD-1013,2/7/2025,East,Electronics,Charger,3,45,31,complete,4
+ORD-1014,2/10/2025,West,Home,Towel set,2,60,48,complete,3.9
+ORD-1015,2/13/2025,North,Clothing,Sweater,1,85,26,returned,2.8
+ORD-1016,2/16/2025,South,Electronics,Webcam,1,95,54,complete,4.5
+ORD-1017,2/19/2025,East,Home,Storage box,4,80,42,complete,4.1
+ORD-1018,2/22/2025,West,Clothing,Cap,2,40,22,complete,4.2
+ORD-1019,2/25/2025,North,Electronics,Speaker,1,130,36,complete,
+ORD-1020,2/28/2025,South,Home,Desk,1,200,47,pending,

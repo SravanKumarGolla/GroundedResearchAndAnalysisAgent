@@ -1,0 +1,41 @@
+Account,Question,Method,Target,Evidence,Rank,Hit@1,Hit@3,MRR@3
+HW-27,What is the illustrative flood deductible for Harbor Works?,Dense,HW-27-POL,"$120,000",1,1,1,1.0
+HW-27,What is the illustrative flood deductible for Harbor Works?,BM25,HW-27-POL,"$120,000",1,1,1,1.0
+HW-27,What is the illustrative flood deductible for Harbor Works?,Hybrid,HW-27-POL,"$120,000",1,1,1,1.0
+HW-27,What is the illustrative flood deductible for Harbor Works?,Hybrid + rerank,HW-27-POL,"$120,000",1,1,1,1.0
+CG-27,Why is the generator test insufficient for the cold storage renewal?,Dense,CG-27-ENG,transfer switch failed,1,1,1,1.0
+CG-27,Why is the generator test insufficient for the cold storage renewal?,BM25,CG-27-ENG,transfer switch failed,1,1,1,1.0
+CG-27,Why is the generator test insufficient for the cold storage renewal?,Hybrid,CG-27-ENG,transfer switch failed,1,1,1,1.0
+CG-27,Why is the generator test insufficient for the cold storage renewal?,Hybrid + rerank,CG-27-ENG,transfer switch failed,1,1,1,1.0
+BR-27,Which lodge building contradicts the roof declaration?,Dense,BR-27-ENG,wood shingles,3,0,1,0.3333333333333333
+BR-27,Which lodge building contradicts the roof declaration?,BM25,BR-27-ENG,wood shingles,2,0,1,0.5
+BR-27,Which lodge building contradicts the roof declaration?,Hybrid,BR-27-ENG,wood shingles,2,0,1,0.5
+BR-27,Which lodge building contradicts the roof declaration?,Hybrid + rerank,BR-27-ENG,wood shingles,3,0,1,0.3333333333333333
+MT-27,"Why does the flood deductible exceed $12,000?",Dense,MT-27-POL,"$25,000",1,1,1,1.0
+MT-27,"Why does the flood deductible exceed $12,000?",BM25,MT-27-POL,"$25,000",1,1,1,1.0
+MT-27,"Why does the flood deductible exceed $12,000?",Hybrid,MT-27-POL,"$25,000",1,1,1,1.0
+MT-27,"Why does the flood deductible exceed $12,000?",Hybrid + rerank,MT-27-POL,"$25,000",1,1,1,1.0
+SL-27,What records separate grid curtailment from physical repairs?,Dense,SL-27-CLM,interval meter readings,1,1,1,1.0
+SL-27,What records separate grid curtailment from physical repairs?,BM25,SL-27-CLM,interval meter readings,1,1,1,1.0
+SL-27,What records separate grid curtailment from physical repairs?,Hybrid,SL-27-CLM,interval meter readings,1,1,1,1.0
+SL-27,What records separate grid curtailment from physical repairs?,Hybrid + rerank,SL-27-CLM,interval meter readings,1,1,1,1.0
+QP-27,Why does the lender schedule appear to duplicate tooling?,Dense,QP-27-SUB,same tooling twice,1,1,1,1.0
+QP-27,Why does the lender schedule appear to duplicate tooling?,BM25,QP-27-SUB,same tooling twice,1,1,1,1.0
+QP-27,Why does the lender schedule appear to duplicate tooling?,Hybrid,QP-27-SUB,same tooling twice,1,1,1,1.0
+QP-27,Why does the lender schedule appear to duplicate tooling?,Hybrid + rerank,QP-27-SUB,same tooling twice,1,1,1,1.0
+AC-27,What evidence is required for smoke damage to unglazed clay?,Dense,AC-27-POL,failed cleaning trial,1,1,1,1.0
+AC-27,What evidence is required for smoke damage to unglazed clay?,BM25,AC-27-POL,failed cleaning trial,2,0,1,0.5
+AC-27,What evidence is required for smoke damage to unglazed clay?,Hybrid,AC-27-POL,failed cleaning trial,1,1,1,1.0
+AC-27,What evidence is required for smoke damage to unglazed clay?,Hybrid + rerank,AC-27-POL,failed cleaning trial,1,1,1,1.0
+DL-27,Why is the data hall claim open with no payment?,Dense,DL-27-CLM,provisional estimate,1,1,1,1.0
+DL-27,Why is the data hall claim open with no payment?,BM25,DL-27-CLM,provisional estimate,1,1,1,1.0
+DL-27,Why is the data hall claim open with no payment?,Hybrid,DL-27-CLM,provisional estimate,1,1,1,1.0
+DL-27,Why is the data hall claim open with no payment?,Hybrid + rerank,DL-27-CLM,provisional estimate,1,1,1,1.0
+MF-27,How would the peak stock option change the wildfire deductible?,Dense,MF-27-POL,"$225,000",1,1,1,1.0
+MF-27,How would the peak stock option change the wildfire deductible?,BM25,MF-27-POL,"$225,000",1,1,1,1.0
+MF-27,How would the peak stock option change the wildfire deductible?,Hybrid,MF-27-POL,"$225,000",1,1,1,1.0
+MF-27,How would the peak stock option change the wildfire deductible?,Hybrid + rerank,MF-27-POL,"$225,000",1,1,1,1.0
+VS-27,Is the charging cabinet certificate still outstanding?,Dense,VS-27-ENG,closed the recommendation,3,0,1,0.3333333333333333
+VS-27,Is the charging cabinet certificate still outstanding?,BM25,VS-27-ENG,closed the recommendation,3,0,1,0.3333333333333333
+VS-27,Is the charging cabinet certificate still outstanding?,Hybrid,VS-27-ENG,closed the recommendation,3,0,1,0.3333333333333333
+VS-27,Is the charging cabinet certificate still outstanding?,Hybrid + rerank,VS-27-ENG,closed the recommendation,3,0,1,0.3333333333333333

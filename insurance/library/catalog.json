@@ -1,0 +1,72 @@
+[
+  {
+    "code": "HW-27",
+    "name": "Harbor Works",
+    "peril": "Flood",
+    "status": "Specialist referral",
+    "question": "What is the illustrative flood deductible for Harbor Works?"
+  },
+  {
+    "code": "CG-27",
+    "name": "Cobalt Grove Cold Storage",
+    "peril": "Flood",
+    "status": "Hold for evidence",
+    "question": "Why is the generator test insufficient for the cold storage renewal?"
+  },
+  {
+    "code": "BR-27",
+    "name": "Birch Relay Lodge",
+    "peril": "Wildfire",
+    "status": "Return to broker",
+    "question": "Which lodge building contradicts the roof declaration?"
+  },
+  {
+    "code": "MT-27",
+    "name": "Mica Thread Studio",
+    "peril": "Flood",
+    "status": "Ready for sign-off",
+    "question": "Why does the flood deductible exceed $12,000?"
+  },
+  {
+    "code": "SL-27",
+    "name": "Saffron Loop Solar",
+    "peril": "Wildfire",
+    "status": "Capacity review",
+    "question": "What records separate grid curtailment from physical repairs?"
+  },
+  {
+    "code": "QP-27",
+    "name": "Quartz Pier Machine Shop",
+    "peril": "Flood",
+    "status": "Schedule correction",
+    "question": "Why does the lender schedule appear to duplicate tooling?"
+  },
+  {
+    "code": "AC-27",
+    "name": "Amber Coil Ceramics",
+    "peril": "Wildfire",
+    "status": "Ready for sign-off",
+    "question": "What evidence is required for smoke damage to unglazed clay?"
+  },
+  {
+    "code": "DL-27",
+    "name": "Delta Lantern Data Hall",
+    "peril": "Flood",
+    "status": "Pending claims review",
+    "question": "Why is the data hall claim open with no payment?"
+  },
+  {
+    "code": "MF-27",
+    "name": "Mulberry Fork Orchard",
+    "peril": "Wildfire",
+    "status": "Seasonal option pending",
+    "question": "How would the peak stock option change the wildfire deductible?"
+  },
+  {
+    "code": "VS-27",
+    "name": "Violet Spur Transit",
+    "peril": "Wildfire",
+    "status": "Ready for sign-off",
+    "question": "Is the charging cabinet certificate still outstanding?"
+  }
+]

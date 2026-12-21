@@ -1,4 +1,4 @@
-"""Streamlit interface for the CSV analysis agent."""
+"""Streamlit entry point and optional CSV analysis tool."""
 
 from __future__ import annotations
 
@@ -20,7 +20,9 @@ from agent import (
     build_agent,
 )
 from schemas import CSVAnalysisResponse
+from branding import APP_NAME
 from tools import ToolCallLimitExceeded
+from ui_theme import apply_focus_style, navigation_menu
 
 LOGGER = logging.getLogger(__name__)
 PREVIEW_ROWS = 10
@@ -179,9 +181,12 @@ def _render_basic_charts(dataframe: pd.DataFrame) -> None:
             st.bar_chart(counts)
 
 
-def main() -> None:
-    st.set_page_config(page_title="CSV Analysis Agent", page_icon="📊", layout="wide")
+def csv_analysis() -> None:
+    st.set_page_config(page_title=f"{APP_NAME} · CSV Analysis", page_icon="📊", layout="wide")
+    apply_focus_style()
     st.title("CSV Analysis Agent")
+    st.page_link("pages/2_Underwriting_Decision_Support.py", label="Underwriting Decision Support")
+    st.page_link("pages/1_Property_Review.py", label="Open the flood and wildfire underwriting workbench")
     st.write("Upload a CSV and ask questions answered using validated analysis tools.")
 
     uploaded_file = st.file_uploader("Upload a CSV file", type=["csv"])
@@ -324,6 +329,43 @@ def main() -> None:
             st.session_state["chat_history"].append(
                 {"role": "assistant", "content": failure_message}
             )
+
+
+def portfolio_page():
+    from insurance.dashboard import portfolio, history_panel
+    st.set_page_config(page_title=f"{APP_NAME} · Portfolio Intelligence", layout="wide")
+    apply_focus_style()
+    st.caption("COMMERCIAL PROPERTY / DECEMBER 2026")
+    st.title("Portfolio Intelligence")
+    view = st.radio("Portfolio view", ["Property exposure", "Claims and reserves"], horizontal=True)
+    portfolio(view)
+    with st.expander("Decision history"):
+        history_panel()
+
+
+def evaluation_page():
+    from insurance.evaluation_view import show_evaluation
+    st.set_page_config(page_title=f"{APP_NAME} · AI Performance & Evaluation", layout="wide")
+    apply_focus_style()
+    st.caption("COMMERCIAL PROPERTY / QUALITY REVIEW")
+    st.title("AI Performance & Evaluation")
+    show_evaluation()
+
+
+def main() -> None:
+    workbench = "pages/2_Underwriting_Decision_Support.py"
+    links = [
+        st.Page(workbench, title="Underwriting Decision Support", icon=":material/assignment_turned_in:", default=True, url_path="home"),
+        st.Page(portfolio_page, title="Portfolio Intelligence", icon=":material/donut_large:", url_path="Portfolio_Intelligence"),
+        st.Page(evaluation_page, title="AI Performance & Evaluation", icon=":material/monitoring:", url_path="AI_Performance"),
+    ]
+    page = st.navigation([*links,
+        st.Page(workbench, title="Underwriting Decision Support", url_path="Underwriting_Decision_Support"),
+        st.Page("pages/1_Property_Review.py", title="Property Review", url_path="Property_Review"),
+        st.Page(csv_analysis, title="CSV Analysis", url_path="CSV_Analysis"),
+    ], position="hidden")
+    navigation_menu(links, page)
+    page.run()
 
 
 if __name__ == "__main__":

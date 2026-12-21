@@ -1,0 +1,68 @@
+Build Week 1 of my project: a CSV analysis agent with a Streamlit chat UI.
+
+First inspect the existing project files and Python environment. Preserve useful existing work. Then give me a brief implementation plan and proceed to implement the app.
+
+## Goal
+
+A user uploads a CSV, asks questions in a Streamlit chat, and gets answers based on calculations performed by safe, predefined analysis tools. The agent must use LangGraph-based orchestration.
+
+Use the current LangChain/LangGraph APIs. For a basic agent, use `create_agent` from `langchain.agents` (built on LangGraph); do not use the deprecated `langgraph.prebuilt.create_react_agent`.
+
+## Model
+
+Use `ChatOpenAI` with the OpenAI Responses API enabled (`use_responses_api=True`). Read the API key and model name from environment variables. Do not hardcode secrets or assume a specific model name. If the installed package versions do not support this configuration, explain the issue and use the current supported equivalent.
+
+## Streamlit UI
+
+- App title: “CSV Analysis Agent”
+- Allow CSV upload.
+- Show the uploaded filename, row count, column names, and a data preview.
+- Provide useful summary metrics and a few basic charts.
+- Include a chat interface using Streamlit chat components.
+- Keep conversation history in Streamlit session state.
+- Render agent answers, tables, and charts clearly.
+- Show tool activity in a readable way, without exposing secrets or raw stack traces.
+- Handle missing files, empty CSVs, unsupported questions, and model/API errors gracefully.
+
+## Agent tools and safety
+
+Expose only explicit, read-only analysis tools, such as:
+
+1. `profile_dataset`: report column names, types, missing values, and basic numeric summaries.
+2. `preview_rows`: return a limited number of rows, optionally filtered using validated column names and values.
+3. `aggregate_data`: calculate count, sum, mean, min, or max, optionally grouped by a validated column.
+4. `prepare_chart`: return a chart type and validated data for Streamlit to render.
+
+Requirements:
+- The agent must use tools for factual calculations; do not let it guess numbers.
+- Validate all requested columns, operations, filters, and chart types against the uploaded CSV.
+- Limit returned rows and tool output size.
+- Never use `eval`, arbitrary Python execution, generated SQL, or filesystem access from the agent.
+- The model must not receive the full CSV if a tool can answer the question.
+- Enforce a hard limit on agent/tool steps per user turn using the current framework’s supported mechanism. If necessary, add an explicit tool-call counter; do not rely on an unbounded loop.
+- If the CSV does not contain enough information, say so clearly.
+
+## Project structure
+
+Use a simple, modular layout, for example:
+
+- `app.py` — Streamlit UI
+- `agent.py` — model and agent setup
+- `tools.py` — validated CSV analysis tools
+- `requirements.txt` or `pyproject.toml`
+- `.env.example` — placeholder variables only
+- `.gitignore` — exclude `.env` and virtual environments
+- `README.md` — setup, configuration, run instructions, and example questions
+
+Keep the UI, agent setup, and analysis functions separate. Avoid unnecessary abstractions.
+
+## Completion
+
+Implement the app, then summarize:
+- Files created or changed
+- How to configure the API key and model
+- How to run it
+- Example questions I can ask
+- Any setup step I must perform manually
+
+Do not put real API keys in files. Do not deploy the app or upload my data anywhere except the configured model provider.

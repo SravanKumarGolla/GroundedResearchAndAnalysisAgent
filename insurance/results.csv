@@ -1,0 +1,85 @@
+strategy,rerank,query,source,evidence,rank,results
+Fixed,False,What flood elevation evidence is required?,manual.md,a current elevation certificate and a site drainage plan,1,manual.md · §1 | submission.md · §2 | schedule.json v1 · §1
+Fixed,False,What backup power should flood controls include?,manual.md,a tested sump pump with backup power,1,manual.md · §2 | manual.md · §1 | schedule.json v1 · §1
+Fixed,False,How long is the flood business interruption waiting period?,manual.md,waiting period for flood is 72 hours,1,manual.md · §2 | manual.md · §5 | schedule.json v1 · §1
+Fixed,False,How do paid losses affect the flood aggregate?,manual.md,Prior paid flood losses in the term reduce the available balance,1,manual.md · §3 | losses.md · §2 | losses.md · §1
+Fixed,False,What wildfire vegetation evidence is needed?,manual.md,defensible space photographs and a vegetation clearance inspection,1,manual.md · §4 | manual.md · §1 | schedule.json v1 · §3
+Fixed,False,Which roof and vent controls apply to wildfire?,manual.md,ember-resistant vents and a noncombustible roof,2,submission.md · §3 | manual.md · §5 | manual.md · §4
+Fixed,False,What is the wildfire waiting period?,manual.md,wildfire business interruption waiting period is 48 hours,1,manual.md · §5 | manual.md · §2 | losses.md · §2
+Fixed,False,What documentation supports smoke remediation?,manual.md,a contamination assessment and itemized remediation invoices,1,manual.md · §6
+Fixed,False,How many years of loss runs are required?,manual.md,five years of currently valued loss runs,1,manual.md · §7 | losses.md · §1 | manual.md · §6
+Fixed,False,What goes into TIV?,manual.md,building plus contents at one location,0,schedule.json v1 · §2 | schedule.json v1 · §3 | schedule.json v1 · §1
+Fixed,False,Who can approve terms?,manual.md,Only a human underwriter may approve terms,1,manual.md · §8
+Fixed,False,What are the warehouse building and contents values?,submission.md,"building value of $3,200,000 and contents of $800,000",1,submission.md · §1 | manual.md · §7 | submission.md · §2
+Fixed,False,Which hazard tiers were assigned to Harbor Works?,submission.md,elevated flood exposure and standard wildfire exposure,0,submission.md · §1 | manual.md · §8 | losses.md · §1
+Fixed,False,What did the broker omit?,submission.md,omitted the drainage plan,1,submission.md · §2
+Fixed,False,How much was paid on the 2024 flood claim?,losses.md,"$180,000 paid for damaged inventory",1,losses.md · §1 | losses.md · §2 | manual.md · §3
+Fixed,False,Were there any wildfire claims?,losses.md,No wildfire claims were reported,1,losses.md · §1 | manual.md · §7 | losses.md · §2
+Fixed,False,What was paid for theft?,losses.md,"theft claim closed with $12,000 paid",1,losses.md · §2 | manual.md · §3 | losses.md · §1
+Fixed,False,What is the standard flood deductible?,schedule.json v1,"Flood Standard deductible per occurrence is 1% of location TIV with a minimum of $25,000",1,schedule.json v1 · §1 | schedule.json v1 · §2 | manual.md · §3
+Fixed,False,What is the minimum for elevated flood?,schedule.json v1,"Flood Elevated deductible per occurrence is 3% of location TIV with a minimum of $75,000",0,schedule.json v1 · §4 | schedule.json v1 · §1 | schedule.json v1 · §3
+Fixed,False,What is the standard wildfire sublimit?,schedule.json v1,"Wildfire Standard sublimit is $2,000,000",2,schedule.json v1 · §2 | schedule.json v1 · §3 | schedule.json v1 · §1
+Fixed,False,What is the elevated wildfire sublimit?,schedule.json v1,"Wildfire Elevated sublimit is $750,000",1,schedule.json v1 · §4 | schedule.json v1 · §3 | schedule.json v1 · §2
+Fixed,True,What flood elevation evidence is required?,manual.md,a current elevation certificate and a site drainage plan,1,manual.md · §1 | submission.md · §2 | schedule.json v1 · §1
+Fixed,True,What backup power should flood controls include?,manual.md,a tested sump pump with backup power,1,manual.md · §2 | manual.md · §1 | schedule.json v1 · §1
+Fixed,True,How long is the flood business interruption waiting period?,manual.md,waiting period for flood is 72 hours,1,manual.md · §2 | manual.md · §5 | schedule.json v1 · §1
+Fixed,True,How do paid losses affect the flood aggregate?,manual.md,Prior paid flood losses in the term reduce the available balance,1,manual.md · §3 | losses.md · §2 | losses.md · §1
+Fixed,True,What wildfire vegetation evidence is needed?,manual.md,defensible space photographs and a vegetation clearance inspection,1,manual.md · §4 | manual.md · §1 | schedule.json v1 · §3
+Fixed,True,Which roof and vent controls apply to wildfire?,manual.md,ember-resistant vents and a noncombustible roof,1,manual.md · §4 | submission.md · §3 | manual.md · §5
+Fixed,True,What is the wildfire waiting period?,manual.md,wildfire business interruption waiting period is 48 hours,1,manual.md · §5 | manual.md · §2 | losses.md · §2
+Fixed,True,What documentation supports smoke remediation?,manual.md,a contamination assessment and itemized remediation invoices,1,manual.md · §6
+Fixed,True,How many years of loss runs are required?,manual.md,five years of currently valued loss runs,1,manual.md · §7 | losses.md · §1 | manual.md · §6
+Fixed,True,What goes into TIV?,manual.md,building plus contents at one location,0,schedule.json v1 · §2 | schedule.json v1 · §3 | schedule.json v1 · §1
+Fixed,True,Who can approve terms?,manual.md,Only a human underwriter may approve terms,1,manual.md · §8
+Fixed,True,What are the warehouse building and contents values?,submission.md,"building value of $3,200,000 and contents of $800,000",1,submission.md · §1 | manual.md · §7 | submission.md · §2
+Fixed,True,Which hazard tiers were assigned to Harbor Works?,submission.md,elevated flood exposure and standard wildfire exposure,0,submission.md · §1 | manual.md · §8 | losses.md · §1
+Fixed,True,What did the broker omit?,submission.md,omitted the drainage plan,1,submission.md · §2
+Fixed,True,How much was paid on the 2024 flood claim?,losses.md,"$180,000 paid for damaged inventory",1,losses.md · §1 | losses.md · §2 | manual.md · §3
+Fixed,True,Were there any wildfire claims?,losses.md,No wildfire claims were reported,1,losses.md · §1 | losses.md · §2 | manual.md · §7
+Fixed,True,What was paid for theft?,losses.md,"theft claim closed with $12,000 paid",1,losses.md · §2 | manual.md · §3 | losses.md · §1
+Fixed,True,What is the standard flood deductible?,schedule.json v1,"Flood Standard deductible per occurrence is 1% of location TIV with a minimum of $25,000",1,schedule.json v1 · §1 | schedule.json v1 · §2 | manual.md · §3
+Fixed,True,What is the minimum for elevated flood?,schedule.json v1,"Flood Elevated deductible per occurrence is 3% of location TIV with a minimum of $75,000",0,schedule.json v1 · §2 | schedule.json v1 · §1 | schedule.json v1 · §4
+Fixed,True,What is the standard wildfire sublimit?,schedule.json v1,"Wildfire Standard sublimit is $2,000,000",2,schedule.json v1 · §2 | schedule.json v1 · §3 | schedule.json v1 · §1
+Fixed,True,What is the elevated wildfire sublimit?,schedule.json v1,"Wildfire Elevated sublimit is $750,000",1,schedule.json v1 · §4 | schedule.json v1 · §3 | schedule.json v1 · §2
+Semantic,False,What flood elevation evidence is required?,manual.md,a current elevation certificate and a site drainage plan,1,manual.md · §1 | submission.md · §3 | schedule.json v1 · §2
+Semantic,False,What backup power should flood controls include?,manual.md,a tested sump pump with backup power,1,manual.md · §2 | manual.md · §6 | schedule.json v1 · §2
+Semantic,False,How long is the flood business interruption waiting period?,manual.md,waiting period for flood is 72 hours,1,manual.md · §3 | manual.md · §7 | losses.md · §2
+Semantic,False,How do paid losses affect the flood aggregate?,manual.md,Prior paid flood losses in the term reduce the available balance,1,manual.md · §4 | losses.md · §3 | losses.md · §1
+Semantic,False,What wildfire vegetation evidence is needed?,manual.md,defensible space photographs and a vegetation clearance inspection,1,manual.md · §5 | manual.md · §1 | schedule.json v1 · §4
+Semantic,False,Which roof and vent controls apply to wildfire?,manual.md,ember-resistant vents and a noncombustible roof,1,manual.md · §6 | submission.md · §3 | manual.md · §2
+Semantic,False,What is the wildfire waiting period?,manual.md,wildfire business interruption waiting period is 48 hours,1,manual.md · §7 | manual.md · §3 | losses.md · §2
+Semantic,False,What documentation supports smoke remediation?,manual.md,a contamination assessment and itemized remediation invoices,1,manual.md · §8
+Semantic,False,How many years of loss runs are required?,manual.md,five years of currently valued loss runs,1,manual.md · §9 | losses.md · §1
+Semantic,False,What goes into TIV?,manual.md,building plus contents at one location,0,schedule.json v1 · §2 | schedule.json v1 · §4 | schedule.json v1 · §3
+Semantic,False,Who can approve terms?,manual.md,Only a human underwriter may approve terms,1,manual.md · §11
+Semantic,False,What are the warehouse building and contents values?,submission.md,"building value of $3,200,000 and contents of $800,000",1,submission.md · §1 | manual.md · §10 | submission.md · §2
+Semantic,False,Which hazard tiers were assigned to Harbor Works?,submission.md,elevated flood exposure and standard wildfire exposure,0,submission.md · §1 | manual.md · §11 | losses.md · §1
+Semantic,False,What did the broker omit?,submission.md,omitted the drainage plan,1,submission.md · §3
+Semantic,False,How much was paid on the 2024 flood claim?,losses.md,"$180,000 paid for damaged inventory",1,losses.md · §1 | losses.md · §3 | manual.md · §4
+Semantic,False,Were there any wildfire claims?,losses.md,No wildfire claims were reported,1,losses.md · §2 | manual.md · §9 | schedule.json v1 · §4
+Semantic,False,What was paid for theft?,losses.md,"theft claim closed with $12,000 paid",1,losses.md · §3 | manual.md · §4 | losses.md · §1
+Semantic,False,What is the standard flood deductible?,schedule.json v1,"Flood Standard deductible per occurrence is 1% of location TIV with a minimum of $25,000",1,schedule.json v1 · §1 | schedule.json v1 · §3 | schedule.json v1 · §2
+Semantic,False,What is the minimum for elevated flood?,schedule.json v1,"Flood Elevated deductible per occurrence is 3% of location TIV with a minimum of $75,000",1,schedule.json v1 · §2 | schedule.json v1 · §4 | schedule.json v1 · §1
+Semantic,False,What is the standard wildfire sublimit?,schedule.json v1,"Wildfire Standard sublimit is $2,000,000",1,schedule.json v1 · §3 | schedule.json v1 · §1 | schedule.json v1 · §4
+Semantic,False,What is the elevated wildfire sublimit?,schedule.json v1,"Wildfire Elevated sublimit is $750,000",1,schedule.json v1 · §4 | schedule.json v1 · §2 | submission.md · §2
+Semantic,True,What flood elevation evidence is required?,manual.md,a current elevation certificate and a site drainage plan,1,manual.md · §1 | submission.md · §3 | schedule.json v1 · §2
+Semantic,True,What backup power should flood controls include?,manual.md,a tested sump pump with backup power,1,manual.md · §2 | manual.md · §6 | schedule.json v1 · §2
+Semantic,True,How long is the flood business interruption waiting period?,manual.md,waiting period for flood is 72 hours,1,manual.md · §3 | manual.md · §7 | losses.md · §2
+Semantic,True,How do paid losses affect the flood aggregate?,manual.md,Prior paid flood losses in the term reduce the available balance,1,manual.md · §4 | losses.md · §3 | losses.md · §1
+Semantic,True,What wildfire vegetation evidence is needed?,manual.md,defensible space photographs and a vegetation clearance inspection,1,manual.md · §5 | manual.md · §1 | schedule.json v1 · §4
+Semantic,True,Which roof and vent controls apply to wildfire?,manual.md,ember-resistant vents and a noncombustible roof,1,manual.md · §6 | submission.md · §3 | manual.md · §2
+Semantic,True,What is the wildfire waiting period?,manual.md,wildfire business interruption waiting period is 48 hours,1,manual.md · §7 | manual.md · §3 | losses.md · §2
+Semantic,True,What documentation supports smoke remediation?,manual.md,a contamination assessment and itemized remediation invoices,1,manual.md · §8
+Semantic,True,How many years of loss runs are required?,manual.md,five years of currently valued loss runs,1,manual.md · §9 | losses.md · §1
+Semantic,True,What goes into TIV?,manual.md,building plus contents at one location,0,schedule.json v1 · §2 | schedule.json v1 · §4 | schedule.json v1 · §3
+Semantic,True,Who can approve terms?,manual.md,Only a human underwriter may approve terms,1,manual.md · §11
+Semantic,True,What are the warehouse building and contents values?,submission.md,"building value of $3,200,000 and contents of $800,000",1,submission.md · §1 | manual.md · §10 | submission.md · §2
+Semantic,True,Which hazard tiers were assigned to Harbor Works?,submission.md,elevated flood exposure and standard wildfire exposure,0,submission.md · §1 | manual.md · §11 | losses.md · §1
+Semantic,True,What did the broker omit?,submission.md,omitted the drainage plan,1,submission.md · §3
+Semantic,True,How much was paid on the 2024 flood claim?,losses.md,"$180,000 paid for damaged inventory",1,losses.md · §1 | losses.md · §3 | manual.md · §4
+Semantic,True,Were there any wildfire claims?,losses.md,No wildfire claims were reported,1,losses.md · §2 | manual.md · §9 | schedule.json v1 · §4
+Semantic,True,What was paid for theft?,losses.md,"theft claim closed with $12,000 paid",1,losses.md · §3 | manual.md · §4 | losses.md · §1
+Semantic,True,What is the standard flood deductible?,schedule.json v1,"Flood Standard deductible per occurrence is 1% of location TIV with a minimum of $25,000",1,schedule.json v1 · §1 | schedule.json v1 · §3 | schedule.json v1 · §2
+Semantic,True,What is the minimum for elevated flood?,schedule.json v1,"Flood Elevated deductible per occurrence is 3% of location TIV with a minimum of $75,000",1,schedule.json v1 · §2 | schedule.json v1 · §4 | schedule.json v1 · §1
+Semantic,True,What is the standard wildfire sublimit?,schedule.json v1,"Wildfire Standard sublimit is $2,000,000",1,schedule.json v1 · §3 | schedule.json v1 · §1 | schedule.json v1 · §4
+Semantic,True,What is the elevated wildfire sublimit?,schedule.json v1,"Wildfire Elevated sublimit is $750,000",1,schedule.json v1 · §4 | schedule.json v1 · §2 | submission.md · §2
